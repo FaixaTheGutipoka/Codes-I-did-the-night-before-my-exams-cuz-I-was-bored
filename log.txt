@@ -1,0 +1,6 @@
+Name	Words	Total_Time(hr)	Days
+Frankenstein	79680	16	3
+Digital Fortress	184470	31	5
+Little Women	114576	19	3
+Almond	82836	16	3
+The Dark Tower I	88560	17	3
